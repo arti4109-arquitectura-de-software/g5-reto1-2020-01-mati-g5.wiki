@@ -1,5 +1,3 @@
-# Atributos de calidad: ASRs
-
 ## Intención de compra
 ![](https://user-images.githubusercontent.com/24414333/74208151-44960b00-4c50-11ea-8033-53094935caf2.PNG)
 
